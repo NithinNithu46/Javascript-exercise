@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .info {
+            border: 5px solid lightseagreen;
+            background-color: plum;
+            width: 70%;
+            padding: 10px;
+            text-align: left;
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <h3>please fill below details</h3>
+    <hr />
+
+    <div>
+        <label>Enter FirstName</label>
+        <input type="text" placeholder="Enter FirstName" value="" id="input1" />
+        <br /><br />
+
+        <label>Enter MiddleName</label>
+        <input type="text" placeholder="Enter MiddleName" value="" id="input2" />
+        <br /><br />
+
+        <label>Enter LastName</label>
+        <input type="text" placeholder="Enter LastName" value="" id="input3" />
+        <br /><br />
+
+        <label>Enter Email</label>
+        <input type="email" placeholder="Enter Email" value="" id="input4" />
+        <br /><br />
+
+        <button type="submit" id="btn1" onclick="show()">submit</button>
+        <button type="reset" id="btn2" onclick="show()">reset</button>
+
+    </div>
+    <br />
+    <section class="info">
+        <label>FirstName:<span id="span1"></span></label>
+        <br />
+
+        <label>middleName:<span id="span2"></span></label>
+        <br />
+
+        <label>lastName:<span id="span3"></span></label>
+        <br />
+
+        <label>email:<span id="span4"></span></label>
+        <br />
+
+    </section>
+
+    <script src="function.js"></script>
+
+
+
+</body>
+
+</html>
